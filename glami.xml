@@ -5736,36 +5736,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55696327115079</ITEM_ID>
-    <ITEMGROUP_ID>11458969829703</ITEMGROUP_ID>
-    <PRODUCTNAME>Béžový elegantný sveter s golierom</PRODUCTNAME>
-    <DESCRIPTION>Béžový elegantný dámsky sveter na každodenné nosenie aj elegantné kombinácie.Detaily produktu Materiál: 50 % viskóza, 28 % polyester, 22 % polyamid Údržba: pranie pri 30 °C podľa pokynov dodávateľa Kód produktu: IR-SW-AC-19702.14</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/bezovy-elegantny-damsky-sveter</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/bezovy-elegantny-damsky-sveter?variant=55696327115079</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Svetre</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_il_Bezowy-elegancki-sweter-z-kolnierzem-420573.jpg?v=1793772640</IMGURL>
-    <PRICE_VAT>32.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694142123</GTIN>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>béžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>L/XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55696327147847</ITEM_ID>
     <ITEMGROUP_ID>11458969862471</ITEMGROUP_ID>
     <PRODUCTNAME>Ecru dámsky sveter polo</PRODUCTNAME>
@@ -5898,36 +5868,6 @@
       <DELIVERY_ID>Kuriér</DELIVERY_ID>
       <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
     </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>L/XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55696327377223</ITEM_ID>
-    <ITEMGROUP_ID>11458969993543</ITEMGROUP_ID>
-    <PRODUCTNAME>Hnedý dámsky sveter s gombíkmi pri výstrihu</PRODUCTNAME>
-    <DESCRIPTION>Hnedý elegantný dámsky sveter na každodenné nosenie aj elegantné kombinácie.Detaily produktu Materiál: 50 % viskóza, 28 % polyester, 22 % polyamid Údržba: pranie pri 30 °C podľa pokynov dodávateľa Kód produktu: IR-SW-AC-19702.14</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/hnedy-elegantny-damsky-sveter</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/hnedy-elegantny-damsky-sveter?variant=55696327377223</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Svetre</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_il_Brazowy-damski-sweter-z-guzikami-przy-dekolcie-420558.jpg?v=1793772649</IMGURL>
-    <PRICE_VAT>32.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694142161</GTIN>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>hnedá</VAL>
-    </PARAM>
     <PARAM>
       <PARAM_NAME>veľkosť</PARAM_NAME>
       <VAL>L/XL</VAL>
@@ -6253,6 +6193,36 @@
     <PARAM>
       <PARAM_NAME>veľkosť</PARAM_NAME>
       <VAL>L/XL</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>55696327835975</ITEM_ID>
+    <ITEMGROUP_ID>11458970255687</ITEMGROUP_ID>
+    <PRODUCTNAME>Bordový elegantný kardigán s veľkými gombíkmi</PRODUCTNAME>
+    <DESCRIPTION>Bordový dámsky kardigán na každodenné nosenie aj elegantné kombinácie.Detaily produktu Materiál: 45 % viskóza, 28 % polyamid, 20 % polyester, 7 % iné vlákna Údržba: pranie pri 30 °C podľa pokynov dodávateľa Kód produktu: IR-SW-W2693.29</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/bordovy-damsky-kardigan</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/bordovy-damsky-kardigan?variant=55696327835975</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Svetre</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_il_Burgundowy-elegancki-kardigan-z-duzymi-guzikami-420823.jpg?v=1793772672</IMGURL>
+    <PRICE_VAT>35.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694146459</GTIN>
+    <MANUFACTURER>ITALY MODA</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>farba</PARAM_NAME>
+      <VAL>bordová</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>S/M</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>size_system</PARAM_NAME>
