@@ -2794,32 +2794,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55140560830791</ITEM_ID>
-    <ITEMGROUP_ID>11211301781831</ITEMGROUP_ID>
-    <PRODUCTNAME>LAKERTA Červené dámske nohavice - 40</PRODUCTNAME>
-    <PRODUCT>LAKERTA Červené dámske nohavice - 40</PRODUCT>
-    <DESCRIPTION>Červené dámske nohavice rovného strihu s vreckami sú výrazným kúskom do pracovného aj každodenného šatníka. Dobre sa kombinujú s jednoduchým topom či sakom.Rozmery od dodávateľaVeľkosť 36 – rozmery v cm, merané naplocho. Pre veľkosti 38, 40 a 42 dodávateľ v dostupnom opise rozmery neuvádza. Šírka v páse: 31 cm. Výška sedu: 29 cm. Celková dĺžka: 108 cm. Detaily produktu Materiál: 85 % bavlna, 15 % elastan Údržba: pranie v práčke pri 30 °C Kód produktu: LK-SP-509755.04</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/cervene-damske-nohavice-model-2?variant=55140560830791</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czerwone-proste-spodnie-materialowe-z-kieszeniami-410692_2.jpg?v=1790176601</IMGURL>
-    <PRICE_VAT>35.90</PRICE_VAT>
-    <MANUFACTURER>LAKERTA</MANUFACTURER>
-    <EAN>5906694004209</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske nohavice | Dámske klasické nohavice</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>červená</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>40</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55140679188807</ITEM_ID>
     <ITEMGROUP_ID>11211330912583</ITEMGROUP_ID>
     <PRODUCTNAME>ITALY MODA Khaki dámske sako - S</PRODUCTNAME>
@@ -5256,32 +5230,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55696327737671</ITEM_ID>
-    <ITEMGROUP_ID>11458970190151</ITEMGROUP_ID>
-    <PRODUCTNAME>ITALY MODA Bordový sveter s ozdobnými gombíkmi na rukávoch - L/XL</PRODUCTNAME>
-    <PRODUCT>ITALY MODA Bordový sveter s ozdobnými gombíkmi na rukávoch - L/XL</PRODUCT>
-    <DESCRIPTION>Bordový dámsky sveter na každodenné nosenie aj elegantné kombinácie.Detaily produktu Materiál: 47 % viskóza, 28 % PBT, 25 % polyamid Údržba: pranie pri 30 °C podľa pokynov dodávateľa Kód produktu: IR-SW-RR1185.48</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/bordovy-damsky-sveter?variant=55696327737671</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Bordowy-sweter-z-ozdobnymi-guzikami-na-rekawach-420753_1.jpg?v=1796031591</IMGURL>
-    <PRICE_VAT>19.90</PRICE_VAT>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <EAN>5906694145957</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámské mikiny a svetry | Dámske svetre a pulóvre</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>bordová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>L/XL</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55696327770439</ITEM_ID>
     <ITEMGROUP_ID>11458970222919</ITEMGROUP_ID>
     <PRODUCTNAME>ITALY MODA Béžový priliehavý sveter s rolákom - S/M</PRODUCTNAME>
@@ -5327,32 +5275,6 @@
     <PARAM>
       <PARAM_NAME>Farba</PARAM_NAME>
       <VAL>béžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>L/XL</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55696327868743</ITEM_ID>
-    <ITEMGROUP_ID>11458970255687</ITEMGROUP_ID>
-    <PRODUCTNAME>ITALY MODA Bordový elegantný kardigán s veľkými gombíkmi - L/XL</PRODUCTNAME>
-    <PRODUCT>ITALY MODA Bordový elegantný kardigán s veľkými gombíkmi - L/XL</PRODUCT>
-    <DESCRIPTION>Bordový dámsky kardigán na každodenné nosenie aj elegantné kombinácie.Detaily produktu Materiál: 45 % viskóza, 28 % polyamid, 20 % polyester, 7 % iné vlákna Údržba: pranie pri 30 °C podľa pokynov dodávateľa Kód produktu: IR-SW-W2693.29</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/bordovy-damsky-kardigan?variant=55696327868743</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Burgundowy-elegancki-kardigan-z-duzymi-guzikami-420823_1.jpg?v=1796031595</IMGURL>
-    <PRICE_VAT>35.90</PRICE_VAT>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <EAN>5906694146466</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámské mikiny a svetry | Dámske svetre a pulóvre</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>bordová</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>Veľkosť</PARAM_NAME>
@@ -5787,32 +5709,6 @@
     <PARAM>
       <PARAM_NAME>Veľkosť</PARAM_NAME>
       <VAL>S/M</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55697384898887</ITEM_ID>
-    <ITEMGROUP_ID>11459110338887</ITEMGROUP_ID>
-    <PRODUCTNAME>ITALY MODA Hnedá kockovaná košeľa s balónovými rukávmi - UNI</PRODUCTNAME>
-    <PRODUCT>ITALY MODA Hnedá kockovaná košeľa s balónovými rukávmi - UNI</PRODUCT>
-    <DESCRIPTION>Hnedá kockovaná košeľa s balónovými rukávmi kombinuje klasický vzor s výraznejším strihovým detailom. Doplňte ju jednofarebnými nohavicami.MateriálZloženie: 95 % bavlna, 5 % elastan.Kód produktu: MI-KS-4384.79</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/hneda-kockovana-kosela-s-balonovymi-rukavmi?variant=55697384898887</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Brazowa-koszula-w-kratke-z-bufiastymi-rekawami-420472_6.jpg?v=1793777732</IMGURL>
-    <PRICE_VAT>28.90</PRICE_VAT>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <EAN>5906694140433</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske blúzky a košele | Dámske košele</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>hnedá</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>UNI</VAL>
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
@@ -6993,32 +6889,6 @@
     <PARAM>
       <PARAM_NAME>Veľkosť</PARAM_NAME>
       <VAL>2XL/3XL</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55958791356743</ITEM_ID>
-    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
-    <PRODUCTNAME>Factory Price Dámska krátka kožušinová bunda s opaskom - S/M</PRODUCTNAME>
-    <PRODUCT>Factory Price Dámska krátka kožušinová bunda s opaskom - S/M</PRODUCT>
-    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791356743</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <MANUFACTURER>Factory Price</MANUFACTURER>
-    <EAN>5906694134180</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske vrchné oblečenie | Dámske bundy</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>Čierna</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>S/M</VAL>
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
