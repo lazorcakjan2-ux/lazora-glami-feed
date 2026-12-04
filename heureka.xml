@@ -2091,28 +2091,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55139491152199</ITEM_ID>
-    <ITEMGROUP_ID>11210787291463</ITEMGROUP_ID>
-    <PRODUCTNAME>LAKERTA Čierne dámske sako - S/M</PRODUCTNAME>
-    <PRODUCT>LAKERTA Čierne dámske sako - S/M</PRODUCT>
-    <DESCRIPTION>Čierne dámske sako je univerzálnym kúskom na pracovné dni aj upravené každodenné outfity. Doplňte ho svetlou blúzkou a elegantnými nohavicami alebo ho skombinujte s džínsami.Overené rozmery – veľkosť S/MPodľa dodávateľa FactoryPrice, merané naplocho: šírka pod pazuchami 60 cm, dĺžka rukáva 47 cm, celková dĺžka 73 cm. Rozmery ostatných veľkostí zatiaľ nie sú potvrdené.Detaily produktu Materiál: 65 % bavlna, 30 % polyester, 5 % elastan Údržba: pranie v práčke pri 30 °C Kód produktu: LK-MA-509034.85</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/cierne-damske-sako-model-3?variant=55139491152199</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czarna-damska-marynarka-z-marszczonym-rekawem-399714_2.jpg?v=1790172003</IMGURL>
-    <PRICE_VAT>38.90</PRICE_VAT>
-    <MANUFACTURER>LAKERTA</MANUFACTURER>
-    <EAN>2016103417186</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske saká a kostýmy | Dámske saká</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>S/M</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55139524444487</ITEM_ID>
     <ITEMGROUP_ID>11210814226759</ITEMGROUP_ID>
     <PRODUCTNAME>ITALY MODA Mentolové dámske sako - S</PRODUCTNAME>
@@ -2418,6 +2396,28 @@
     <PARAM>
       <PARAM_NAME>Veľkosť</PARAM_NAME>
       <VAL>S</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>55139886203207</ITEM_ID>
+    <ITEMGROUP_ID>11211030102343</ITEMGROUP_ID>
+    <PRODUCTNAME>LAKERTA Čierne dámske nohavice - M</PRODUCTNAME>
+    <PRODUCT>LAKERTA Čierne dámske nohavice - M</PRODUCT>
+    <DESCRIPTION>Čierne dámske nohavice s obsahom bavlny a elastanu sú všestranným kúskom pre bežné aj upravené kombinácie. S pleteným svetrom a teniskami vytvoríte ležérny outfit, s košeľou a mokasínami zase elegantnejší vzhľad. Neutrálna farba umožňuje jednoduché kombinovanie.Detaily produktu Materiál: 50 % bavlna, 45 % polyester, 5 % elastan Údržba: pranie v práčke pri 30 °C Kód produktu: LK-SP-509480.35P</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/cierne-damske-nohavice-model-3?variant=55139886203207</URL>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czarne-spodnie-ze-skory-ekologicznej-z-paskiem-404604_3.jpg?v=1790173754</IMGURL>
+    <PRICE_VAT>34.90</PRICE_VAT>
+    <MANUFACTURER>LAKERTA</MANUFACTURER>
+    <EAN>2016103487172</EAN>
+    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske nohavice | Dámske klasické nohavice</CATEGORYTEXT>
+    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <DELIVERY>
+      <DELIVERY_ID>DPD</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>Veľkosť</PARAM_NAME>
+      <VAL>M</VAL>
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
@@ -5634,6 +5634,32 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>55697383358791</ITEM_ID>
+    <ITEMGROUP_ID>11459109093703</ITEMGROUP_ID>
+    <PRODUCTNAME>LAKERTA Krémová rebrovaná blúzka s ozdobnými gombíkmi - M/L</PRODUCTNAME>
+    <PRODUCT>LAKERTA Krémová rebrovaná blúzka s ozdobnými gombíkmi - M/L</PRODUCT>
+    <DESCRIPTION>Krémová rebrovaná blúzka s ozdobnými gombíkmi je ľahko kombinovateľný kúsok na bežné nosenie. Hodí sa k džínsom, nohaviciam aj sukni.MateriálZloženie: 85 % bavlna, 15 % elastan.Kód produktu: LK-BZ-510188.99</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/kremova-rebrovana-bluzka-s-ozdobnymi-gombikmi?variant=55697383358791</URL>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Ecru-prazkowana-bluzka-z-ozdobnymi-guzikami-420638_6.jpg?v=1793777723</IMGURL>
+    <PRICE_VAT>27.90</PRICE_VAT>
+    <MANUFACTURER>LAKERTA</MANUFACTURER>
+    <EAN>5906694143090</EAN>
+    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske blúzky a košele | Dámske blúzky</CATEGORYTEXT>
+    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <DELIVERY>
+      <DELIVERY_ID>DPD</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>Farba</PARAM_NAME>
+      <VAL>krémová</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>Veľkosť</PARAM_NAME>
+      <VAL>M/L</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>55697383391559</ITEM_ID>
     <ITEMGROUP_ID>11459109093703</ITEMGROUP_ID>
     <PRODUCTNAME>LAKERTA Krémová rebrovaná blúzka s ozdobnými gombíkmi - L/XL</PRODUCTNAME>
@@ -6105,32 +6131,6 @@
     <PARAM>
       <PARAM_NAME>Farba</PARAM_NAME>
       <VAL>Tmavohnedá</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>ONE SIZE</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55958662545735</ITEM_ID>
-    <ITEMGROUP_ID>11575915512135</ITEMGROUP_ID>
-    <PRODUCTNAME>Factory Price Krátky dámsky kožuch z umelej kožušiny s veľkým golierom - ONE SIZE</PRODUCTNAME>
-    <PRODUCT>Factory Price Krátky dámsky kožuch z umelej kožušiny s veľkým golierom - ONE SIZE</PRODUCT>
-    <DESCRIPTION>Krátky hebký kožuch s veľkým golierom je výrazným kúskom zimného šatníka. Vynikne v kombinácii s elegantnými nohavicami aj jednoduchými šatami.Detaily produktu: Krátky strih a výrazný golier Umelá kožušina Farby: béžová, tmavohnedá, čierna Univerzálna veľkosť (ONE SIZE) Materiál: 100 % polyester.Kód produktu: CS-KR-H-6.23</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/kratky-damsky-kozuch-z-umelej-kozusiny-s-velkym-golierom?variant=55958662545735</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Bezowe-krotkie-futerko-z-duzym-kolnierzem-422057_6.jpg?v=1795207840</IMGURL>
-    <PRICE_VAT>59.90</PRICE_VAT>
-    <MANUFACTURER>Factory Price</MANUFACTURER>
-    <EAN>5906694164606</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske vrchné oblečenie | Dámske kabáty</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>Čierna</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>Veľkosť</PARAM_NAME>
