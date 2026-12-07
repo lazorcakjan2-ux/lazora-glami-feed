@@ -5613,32 +5613,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55697383358791</ITEM_ID>
-    <ITEMGROUP_ID>11459109093703</ITEMGROUP_ID>
-    <PRODUCTNAME>LAKERTA Krémová rebrovaná blúzka s ozdobnými gombíkmi - M/L</PRODUCTNAME>
-    <PRODUCT>LAKERTA Krémová rebrovaná blúzka s ozdobnými gombíkmi - M/L</PRODUCT>
-    <DESCRIPTION>Krémová rebrovaná blúzka s ozdobnými gombíkmi je ľahko kombinovateľný kúsok na bežné nosenie. Hodí sa k džínsom, nohaviciam aj sukni.MateriálZloženie: 85 % bavlna, 15 % elastan.Kód produktu: LK-BZ-510188.99</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/kremova-rebrovana-bluzka-s-ozdobnymi-gombikmi?variant=55697383358791</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Ecru-prazkowana-bluzka-z-ozdobnymi-guzikami-420638_6.jpg?v=1793777723</IMGURL>
-    <PRICE_VAT>27.90</PRICE_VAT>
-    <MANUFACTURER>LAKERTA</MANUFACTURER>
-    <EAN>5906694143090</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske blúzky a košele | Dámske blúzky</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>krémová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>M/L</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55697383391559</ITEM_ID>
     <ITEMGROUP_ID>11459109093703</ITEMGROUP_ID>
     <PRODUCTNAME>LAKERTA Krémová rebrovaná blúzka s ozdobnými gombíkmi - L/XL</PRODUCTNAME>
@@ -6690,32 +6664,6 @@
     <PARAM>
       <PARAM_NAME>Veľkosť</PARAM_NAME>
       <VAL>2XL/3XL</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55958791291207</ITEM_ID>
-    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
-    <PRODUCTNAME>Factory Price Dámska krátka kožušinová bunda s opaskom - L/XL</PRODUCTNAME>
-    <PRODUCT>Factory Price Dámska krátka kožušinová bunda s opaskom - L/XL</PRODUCT>
-    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791291207</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <MANUFACTURER>Factory Price</MANUFACTURER>
-    <EAN>5906694134258</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske vrchné oblečenie | Dámske bundy</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>Tmavobéžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>L/XL</VAL>
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
