@@ -6665,36 +6665,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55912738652487</ITEM_ID>
-    <ITEMGROUP_ID>11557012275527</ITEMGROUP_ID>
-    <PRODUCTNAME>Hnedé šaty s naberanými rukávmi RUE PARIS</PRODUCTNAME>
-    <DESCRIPTION>Hnedé šaty RUE PARIS s naberanými rukávmi dodajú každodennému šatníku jemnú romantiku.Výraznejšie rukávy vytvárajú zaujímavú siluetu a teplý hnedý odtieň sa výborne kombinuje s béžovou, krémovou aj čiernou. Šaty sú vhodné na prechádzky, do mesta, na kávu aj neformálne stretnutia.Na bežný deň ich doplňte teniskami alebo členkovými čižmami. S jednoduchou kabelkou a decentnými šperkami získate upravený mestský outfit.Prečo si ich obľúbite? Romantické naberané rukávy Ľahko kombinovateľná farba Všestranné každodenné využitie Detaily produktuMateriál: 50 % viskóza, 50 % elastan.Údržba: Pranie v práčke pri 30 °C.Kód produktu: RV-SK-A1064.09</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/hnede-saty-s-naberanymi-rukavmi-rue-paris</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/hnede-saty-s-naberanymi-rukavmi-rue-paris?variant=55912738652487</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Šaty</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Brazowa-sukienka-z-kwiatowym-haftem-na-rekawach-RUE-PARIS-422296_1.jpg?v=1795203761</IMGURL>
-    <PRICE_VAT>25.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694167256</GTIN>
-    <MANUFACTURER>RUE PARIS</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>hnedá</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>L/XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55958343745863</ITEM_ID>
     <ITEMGROUP_ID>11575638982983</ITEMGROUP_ID>
     <PRODUCTNAME>Hnedé riasené midi šaty RUE PARIS so zlatým detailom</PRODUCTNAME>
@@ -7291,36 +7261,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55958735978823</ITEM_ID>
-    <ITEMGROUP_ID>11575982293319</ITEMGROUP_ID>
-    <PRODUCTNAME>Dámsky krátky kabát so zapínaním na háčiky a ozdobnými pásikmi</PRODUCTNAME>
-    <DESCRIPTION>Elegantný krátky kabát s ozdobnými pásikmi je ideálnym doplnkom k nohavicovým kostýmom aj šatám. Zapínanie na háčiky podčiarkuje jeho čistú líniu.Detaily produktu: Krátky strih Ozdobné pásiky Zapínanie na háčiky Farby: hnedá, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-38.97P</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/damsky-kratky-kabat-s-ozdobnymi-pasikmi-a-primesou-vlny-1</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/damsky-kratky-kabat-s-ozdobnymi-pasikmi-a-primesou-vlny-1?variant=55958735978823</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Kabáty</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czarne-damskie-futro-z-ozdobnymi-paskami-420053_1.jpg?v=1795207850</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694133299</GTIN>
-    <MANUFACTURER>Factory Price</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>Čierna</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>L/XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55958736011591</ITEM_ID>
     <ITEMGROUP_ID>11575982293319</ITEMGROUP_ID>
     <PRODUCTNAME>Dámsky krátky kabát so zapínaním na háčiky a ozdobnými pásikmi</PRODUCTNAME>
@@ -7561,6 +7501,66 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>55958791258439</ITEM_ID>
+    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
+    <PRODUCTNAME>Dámska krátka kožušinová bunda s opaskom</PRODUCTNAME>
+    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791258439</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Kabáty</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
+    <PRICE_VAT>64.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694134241</GTIN>
+    <MANUFACTURER>Factory Price</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>farba</PARAM_NAME>
+      <VAL>Tmavobéžová</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>S/M</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>55958791291207</ITEM_ID>
+    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
+    <PRODUCTNAME>Dámska krátka kožušinová bunda s opaskom</PRODUCTNAME>
+    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791291207</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Kabáty</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
+    <PRICE_VAT>64.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694134258</GTIN>
+    <MANUFACTURER>Factory Price</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>farba</PARAM_NAME>
+      <VAL>Tmavobéžová</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>L/XL</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>55958791323975</ITEM_ID>
     <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
     <PRODUCTNAME>Dámska krátka kožušinová bunda s opaskom</PRODUCTNAME>
@@ -7584,6 +7584,36 @@
     <PARAM>
       <PARAM_NAME>veľkosť</PARAM_NAME>
       <VAL>2XL/3XL</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>55958791356743</ITEM_ID>
+    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
+    <PRODUCTNAME>Dámska krátka kožušinová bunda s opaskom</PRODUCTNAME>
+    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791356743</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Kabáty</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
+    <PRICE_VAT>64.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694134180</GTIN>
+    <MANUFACTURER>Factory Price</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>farba</PARAM_NAME>
+      <VAL>Čierna</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>S/M</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>size_system</PARAM_NAME>
@@ -7644,6 +7674,122 @@
     <PARAM>
       <PARAM_NAME>veľkosť</PARAM_NAME>
       <VAL>2XL/3XL</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>56272078176583</ITEM_ID>
+    <ITEMGROUP_ID>11696190128455</ITEMGROUP_ID>
+    <PRODUCTNAME>Bordové trblietavé maxi šaty s brošňou</PRODUCTNAME>
+    <DESCRIPTION>Elegantné spoločenské maxi šaty s prekladaným výstrihom, dlhými rukávmi, riasením a ozdobnou brošňou. Trblietavý rebrovaný materiál je ideálny na slávnostné príležitosti.Materiál: 70 % polyester, 30 % viskóza. Pranie pri 30 °C.Kód produktu: IT-SK-21625-4.52</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/bordove-trblietave-maxi-saty-s-brosnou</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/bordove-trblietave-maxi-saty-s-brosnou?variant=56272078176583</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Šaty</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/preview_images/35a985c9fd7d438baf984203b94266b3.thumbnail.0000000000.jpg?v=1796724733</IMGURL>
+    <PRICE_VAT>24.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694163609</GTIN>
+    <MANUFACTURER>RUE PARIS</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>farba</PARAM_NAME>
+      <VAL>bordová</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>UNI</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>56272078373191</ITEM_ID>
+    <ITEMGROUP_ID>11696190325063</ITEMGROUP_ID>
+    <PRODUCTNAME>Čierne trblietavé maxi šaty s brošňou</PRODUCTNAME>
+    <DESCRIPTION>Elegantné spoločenské maxi šaty s prekladaným výstrihom, dlhými rukávmi, riasením a ozdobnou brošňou. Trblietavý rebrovaný materiál je ideálny na slávnostné príležitosti.Materiál: 70 % polyester, 30 % viskóza. Pranie pri 30 °C.Kód produktu: IT-SK-21625-4.52</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/cierne-trblietave-maxi-saty-s-brosnou</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/cierne-trblietave-maxi-saty-s-brosnou?variant=56272078373191</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Šaty</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czarna-maxi-sukienka-z-kopertowym-dekoltem-RUE-PARIS-422000_1.jpg?v=1796725042</IMGURL>
+    <PRICE_VAT>24.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694163586</GTIN>
+    <MANUFACTURER>RUE PARIS</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>UNI</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>56272078602567</ITEM_ID>
+    <ITEMGROUP_ID>11696190521671</ITEMGROUP_ID>
+    <PRODUCTNAME>Červené trblietavé maxi šaty s brošňou</PRODUCTNAME>
+    <DESCRIPTION>Elegantné spoločenské maxi šaty s prekladaným výstrihom, dlhými rukávmi, riasením a ozdobnou brošňou. Trblietavý rebrovaný materiál je ideálny na slávnostné príležitosti.Materiál: 70 % polyester, 30 % viskóza. Pranie pri 30 °C.Kód produktu: IT-SK-21625-4.52</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/cervene-trblietave-maxi-saty-s-brosnou</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/cervene-trblietave-maxi-saty-s-brosnou?variant=56272078602567</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Šaty</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czerwona-brokatowa-sukienka-z-rozcieciem-RUE-PARIS-422006_1.jpg?v=1796725046</IMGURL>
+    <PRICE_VAT>24.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694163593</GTIN>
+    <MANUFACTURER>RUE PARIS</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>farba</PARAM_NAME>
+      <VAL>červená</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>UNI</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>56272078930247</ITEM_ID>
+    <ITEMGROUP_ID>11696190849351</ITEMGROUP_ID>
+    <PRODUCTNAME>Svetlohnedé trblietavé maxi šaty s brošňou</PRODUCTNAME>
+    <DESCRIPTION>Elegantné spoločenské maxi šaty s prekladaným výstrihom, dlhými rukávmi, riasením a ozdobnou brošňou. Trblietavý rebrovaný materiál je ideálny na slávnostné príležitosti.Materiál: 70 % polyester, 30 % viskóza. Pranie pri 30 °C.Kód produktu: IT-SK-21625-4.52</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/svetlohnede-trblietave-maxi-saty-s-brosnou</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/svetlohnede-trblietave-maxi-saty-s-brosnou?variant=56272078930247</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Šaty</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobrazowa-wieczorowa-sukienka-z-drapowaniem-RUE-PARIS-421988_1.jpg?v=1796725051</IMGURL>
+    <PRICE_VAT>24.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694163616</GTIN>
+    <MANUFACTURER>RUE PARIS</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>farba</PARAM_NAME>
+      <VAL>svetlohnedá</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>UNI</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>size_system</PARAM_NAME>
