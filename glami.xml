@@ -151,66 +151,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55137153450311</ITEM_ID>
-    <ITEMGROUP_ID>11209456550215</ITEMGROUP_ID>
-    <PRODUCTNAME>Červená dámska rebrovaná blúzka Rue Paris</PRODUCTNAME>
-    <DESCRIPTION>Dámska rebrovaná blúzka Rue Paris z bavlnenej zmesi s elastanom. Vďaka pružnému materiálu sa pohodlne nosí a ľahko kombinuje s nohavicami aj sukňami.Farba: červená.Materiál: 90 % bavlna, 10 % elastan.Údržba: Pranie v práčke pri 30 °C.Kód produktu: RV-BZ-5223.15.</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/cervena-damska-rebrovana-bluzka-rue-paris</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/cervena-damska-rebrovana-bluzka-rue-paris?variant=55137153450311</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Blúzky a košele</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_RUE-PARIS-Czerwona-prazkowana-bluzka-Lauren-340386_3.jpg?v=1790163081</IMGURL>
-    <PRICE_VAT>20.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>2016102497264</GTIN>
-    <MANUFACTURER>RUE PARIS</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>červená</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>M</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55137153515847</ITEM_ID>
-    <ITEMGROUP_ID>11209456550215</ITEMGROUP_ID>
-    <PRODUCTNAME>Červená dámska rebrovaná blúzka Rue Paris</PRODUCTNAME>
-    <DESCRIPTION>Dámska rebrovaná blúzka Rue Paris z bavlnenej zmesi s elastanom. Vďaka pružnému materiálu sa pohodlne nosí a ľahko kombinuje s nohavicami aj sukňami.Farba: červená.Materiál: 90 % bavlna, 10 % elastan.Údržba: Pranie v práčke pri 30 °C.Kód produktu: RV-BZ-5223.15.</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/cervena-damska-rebrovana-bluzka-rue-paris</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/cervena-damska-rebrovana-bluzka-rue-paris?variant=55137153515847</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Blúzky a košele</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_RUE-PARIS-Czerwona-prazkowana-bluzka-Lauren-340386_3.jpg?v=1790163081</IMGURL>
-    <PRICE_VAT>20.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>2016102497288</GTIN>
-    <MANUFACTURER>RUE PARIS</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>červená</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55137156923719</ITEM_ID>
     <ITEMGROUP_ID>11209458090311</ITEMGROUP_ID>
     <PRODUCTNAME>Sivá dámska rebrovaná blúzka Rue Paris</PRODUCTNAME>
@@ -2262,36 +2202,6 @@
     <PARAM>
       <PARAM_NAME>size_system</PARAM_NAME>
       <VAL>EU</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55139370533191</ITEM_ID>
-    <ITEMGROUP_ID>11210702389575</ITEMGROUP_ID>
-    <PRODUCTNAME>Pistáciová dámska rebrovaná blúzka Rue Paris</PRODUCTNAME>
-    <DESCRIPTION>Dámska rebrovaná blúzka Rue Paris z bavlnenej zmesi s elastanom. Vďaka pružnému materiálu sa pohodlne nosí a ľahko kombinuje s nohavicami aj sukňami.Farba: pistacjowy.Materiál: 90 % bavlna, 10 % elastan.Údržba: Pranie v práčke pri 30 °C.Kód produktu: RV-BZ-5223.15.</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/pistaciova-damska-rebrovana-bluzka-rue-paris</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/pistaciova-damska-rebrovana-bluzka-rue-paris?variant=55139370533191</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Blúzky a košele</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Pistacjowa-bluzka-basic-z-bufiastym-rekawem-RUE-PARIS-400543_1.jpg?v=1790171574</IMGURL>
-    <PRICE_VAT>20.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>2016103431861</GTIN>
-    <MANUFACTURER>RUE PARIS</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>pistacjowy</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>S</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
@@ -6025,66 +5935,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55696327901511</ITEM_ID>
-    <ITEMGROUP_ID>11458970288455</ITEMGROUP_ID>
-    <PRODUCTNAME>Hnedý dámsky kardigán s flitrami</PRODUCTNAME>
-    <DESCRIPTION>Hnedý dámsky kardigán na každodenné nosenie aj elegantné kombinácie.Detaily produktu Materiál: 45 % viskóza, 28 % polyamid, 20 % polyester, 7 % iné vlákna Údržba: pranie pri 30 °C podľa pokynov dodávateľa Kód produktu: IR-SW-W2693.29</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/hnedy-damsky-kardigan-1</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/hnedy-damsky-kardigan-1?variant=55696327901511</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Svetre</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Brazowy-damski-kardigan-z-cekinami-420815_1.jpg?v=1796031597</IMGURL>
-    <PRICE_VAT>35.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694146411</GTIN>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>hnedá</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>S/M</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55696327934279</ITEM_ID>
-    <ITEMGROUP_ID>11458970288455</ITEMGROUP_ID>
-    <PRODUCTNAME>Hnedý dámsky kardigán s flitrami</PRODUCTNAME>
-    <DESCRIPTION>Hnedý dámsky kardigán na každodenné nosenie aj elegantné kombinácie.Detaily produktu Materiál: 45 % viskóza, 28 % polyamid, 20 % polyester, 7 % iné vlákna Údržba: pranie pri 30 °C podľa pokynov dodávateľa Kód produktu: IR-SW-W2693.29</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/hnedy-damsky-kardigan-1</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/hnedy-damsky-kardigan-1?variant=55696327934279</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Svetre</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Brazowy-damski-kardigan-z-cekinami-420815_1.jpg?v=1796031597</IMGURL>
-    <PRICE_VAT>35.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694146428</GTIN>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>hnedá</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>L/XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55696327967047</ITEM_ID>
     <ITEMGROUP_ID>11458970321223</ITEMGROUP_ID>
     <PRODUCTNAME>Čokoládovohnedý kardigán s veľkými gombíkmi</PRODUCTNAME>
@@ -7374,36 +7224,6 @@
     <PARAM>
       <PARAM_NAME>veľkosť</PARAM_NAME>
       <VAL>2XL/3XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55958791160135</ITEM_ID>
-    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
-    <PRODUCTNAME>Dámska krátka kožušinová bunda s opaskom</PRODUCTNAME>
-    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791160135</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Kabáty</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694134210</GTIN>
-    <MANUFACTURER>Factory Price</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>Svetlobéžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>S/M</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>size_system</PARAM_NAME>
