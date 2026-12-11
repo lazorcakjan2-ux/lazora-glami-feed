@@ -5385,36 +5385,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55284389642567</ITEM_ID>
-    <ITEMGROUP_ID>11276865569095</ITEMGROUP_ID>
-    <PRODUCTNAME>Svetlobéžové dámske šaty</PRODUCTNAME>
-    <DESCRIPTION>Svetlobéžové dámske šaty sú elegantným základom na vytváranie jemných, harmonických outfitov.Svetlý neutrálny odtieň pôsobí čisto a nadčasovo. Šaty sa jednoducho kombinujú s krémovou, hnedou aj čiernou farbou, takže ich využijete pri rôznych príležitostiach.Doplňte ich béžovými lodičkami pre elegantný vzhľad alebo členkovými topánkami a kabátom na bežný deň.Prečo si ich obľúbite? Jemná svetlobéžová farba Univerzálny základ šatníka Jednoduché kombinovanie Detaily produktu Materiál: 50 % viskóza, 28 % polyester, 22 % polyamid Údržba: pranie v práčke pri 30 °C Kód produktu: IR-SK-57884.04</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/svetlobezove-damske-saty</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/svetlobezove-damske-saty?variant=55284389642567</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Šaty</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowa-dzianinowa-sukienka-z-bufiastym-rekawem-420684_3.jpg?v=1791185692</IMGURL>
-    <PRICE_VAT>27.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694143571</GTIN>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>svetlobéžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>L/XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55284390166855</ITEM_ID>
     <ITEMGROUP_ID>11276866027847</ITEMGROUP_ID>
     <PRODUCTNAME>Čierne saténové šaty kimonového strihu</PRODUCTNAME>
@@ -6811,36 +6781,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55958689579335</ITEM_ID>
-    <ITEMGROUP_ID>11575939596615</ITEMGROUP_ID>
-    <PRODUCTNAME>Elegantný dámsky krátky kabát s golierom a prímesou vlny</PRODUCTNAME>
-    <DESCRIPTION>Krátky kabát s golierom a podielom vlny a angory spája nadčasovú eleganciu s výrazným zimným štýlom. Hodí sa k šatám aj elegantným nohaviciam.Detaily produktu: Krátky strih s golierom Farby: čierno-béžová, ecru, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-75.00P</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/elegantny-damsky-kratky-kabat-s-golierom-a-primesou-vlny</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/elegantny-damsky-kratky-kabat-s-golierom-a-primesou-vlny?variant=55958689579335</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Kabáty</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czarno-bezowe-krotkie-futro-z-podszewka-420049_3.jpg?v=1795207847</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694133497</GTIN>
-    <MANUFACTURER>Factory Price</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>Ecru</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>S/M</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55958689644871</ITEM_ID>
     <ITEMGROUP_ID>11575939596615</ITEMGROUP_ID>
     <PRODUCTNAME>Elegantný dámsky krátky kabát s golierom a prímesou vlny</PRODUCTNAME>
@@ -6864,6 +6804,36 @@
     <PARAM>
       <PARAM_NAME>veľkosť</PARAM_NAME>
       <VAL>2XL/3XL</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>55958689677639</ITEM_ID>
+    <ITEMGROUP_ID>11575939596615</ITEMGROUP_ID>
+    <PRODUCTNAME>Elegantný dámsky krátky kabát s golierom a prímesou vlny</PRODUCTNAME>
+    <DESCRIPTION>Krátky kabát s golierom a podielom vlny a angory spája nadčasovú eleganciu s výrazným zimným štýlom. Hodí sa k šatám aj elegantným nohaviciam.Detaily produktu: Krátky strih s golierom Farby: čierno-béžová, ecru, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-75.00P</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/elegantny-damsky-kratky-kabat-s-golierom-a-primesou-vlny</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/elegantny-damsky-kratky-kabat-s-golierom-a-primesou-vlny?variant=55958689677639</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Kabáty</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czarno-bezowe-krotkie-futro-z-podszewka-420049_3.jpg?v=1795207847</IMGURL>
+    <PRICE_VAT>64.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694133435</GTIN>
+    <MANUFACTURER>Factory Price</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>farba</PARAM_NAME>
+      <VAL>Čierna</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>S/M</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>size_system</PARAM_NAME>
@@ -7231,36 +7201,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55958791192903</ITEM_ID>
-    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
-    <PRODUCTNAME>Dámska krátka kožušinová bunda s opaskom</PRODUCTNAME>
-    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791192903</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Kabáty</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694134227</GTIN>
-    <MANUFACTURER>Factory Price</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>Svetlobéžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>L/XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55958791225671</ITEM_ID>
     <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
     <PRODUCTNAME>Dámska krátka kožušinová bunda s opaskom</PRODUCTNAME>
@@ -7284,36 +7224,6 @@
     <PARAM>
       <PARAM_NAME>veľkosť</PARAM_NAME>
       <VAL>2XL/3XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55958791258439</ITEM_ID>
-    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
-    <PRODUCTNAME>Dámska krátka kožušinová bunda s opaskom</PRODUCTNAME>
-    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791258439</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Kabáty</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694134241</GTIN>
-    <MANUFACTURER>Factory Price</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>Tmavobéžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>S/M</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>size_system</PARAM_NAME>
