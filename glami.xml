@@ -2991,36 +2991,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55140529766727</ITEM_ID>
-    <ITEMGROUP_ID>11211282121031</ITEMGROUP_ID>
-    <PRODUCTNAME>Béžový dámsky oversize sveter s prímesou vlny</PRODUCTNAME>
-    <DESCRIPTION>Pohodlný dámsky oversize sveter s voľnejším strihom, vhodný na každodenné nosenie a vrstvenie. Jemná pletenina s prímesou vlny doplní ležérny šatník.Farba: béžová.Materiál: 65 % akryl, 9 % vlna, 9 % viskóza, 17 % polyamid.Údržba: Pranie v práčke pri 30 °C.Kód produktu: MI-SW-2912.10X.</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/bezovy-damsky-oversize-sveter-s-primesou-vlny</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/bezovy-damsky-oversize-sveter-s-primesou-vlny?variant=55140529766727</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Svetre</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Bezowy-sweter-oversize-z-domieszka-welny-410138_1.jpg?v=1790176404</IMGURL>
-    <PRICE_VAT>35.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>2016103574742</GTIN>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>béžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>ONE SIZE</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55140560765255</ITEM_ID>
     <ITEMGROUP_ID>11211301781831</ITEMGROUP_ID>
     <PRODUCTNAME>Červené dámske nohavice</PRODUCTNAME>
@@ -3464,36 +3434,6 @@
     <PARAM>
       <PARAM_NAME>veľkosť</PARAM_NAME>
       <VAL>XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55141243846983</ITEM_ID>
-    <ITEMGROUP_ID>11211434459463</ITEMGROUP_ID>
-    <PRODUCTNAME>Tmavohnedé dámske nohavice</PRODUCTNAME>
-    <DESCRIPTION>Tmavohnedé dámske nohavice sa hodia k jednoduchému topu, košeli aj saku. Vytvoríte s nimi kombináciu na bežné nosenie alebo upravenejší pracovný outfit.Detaily produktu Materiál: 95 % polyester, 5 % elastan Údržba: pranie v práčke pri 30 °C Kód produktu: IT-SP-FL9068.96</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/tmavohnede-damske-nohavice-model-1</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/tmavohnede-damske-nohavice-model-1?variant=55141243846983</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Nohavice</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Ciemnobrazowe-eleganckie-spodnie-kuloty-RUE-PARIS-413744_6.jpg?v=1790177955</IMGURL>
-    <PRICE_VAT>24.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694049729</GTIN>
-    <MANUFACTURER>RUE PARIS</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>tmavohnedá</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>S</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>size_system</PARAM_NAME>
