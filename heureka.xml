@@ -2587,32 +2587,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55140529766727</ITEM_ID>
-    <ITEMGROUP_ID>11211282121031</ITEMGROUP_ID>
-    <PRODUCTNAME>ITALY MODA Béžový dámsky oversize sveter s prímesou vlny - ONE SIZE</PRODUCTNAME>
-    <PRODUCT>ITALY MODA Béžový dámsky oversize sveter s prímesou vlny - ONE SIZE</PRODUCT>
-    <DESCRIPTION>Pohodlný dámsky oversize sveter s voľnejším strihom, vhodný na každodenné nosenie a vrstvenie. Jemná pletenina s prímesou vlny doplní ležérny šatník.Farba: béžová.Materiál: 65 % akryl, 9 % vlna, 9 % viskóza, 17 % polyamid.Údržba: Pranie v práčke pri 30 °C.Kód produktu: MI-SW-2912.10X.</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/bezovy-damsky-oversize-sveter-s-primesou-vlny?variant=55140529766727</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Bezowy-sweter-oversize-z-domieszka-welny-410138_1.jpg?v=1790176404</IMGURL>
-    <PRICE_VAT>35.90</PRICE_VAT>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <EAN>2016103574742</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámské mikiny a svetry | Dámske svetre a pulóvre</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>béžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>ONE SIZE</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55140560765255</ITEM_ID>
     <ITEMGROUP_ID>11211301781831</ITEMGROUP_ID>
     <PRODUCTNAME>LAKERTA Červené dámske nohavice - 36</PRODUCTNAME>
@@ -3000,32 +2974,6 @@
     <PARAM>
       <PARAM_NAME>Veľkosť</PARAM_NAME>
       <VAL>XL</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55141243846983</ITEM_ID>
-    <ITEMGROUP_ID>11211434459463</ITEMGROUP_ID>
-    <PRODUCTNAME>RUE PARIS Tmavohnedé dámske nohavice - S</PRODUCTNAME>
-    <PRODUCT>RUE PARIS Tmavohnedé dámske nohavice - S</PRODUCT>
-    <DESCRIPTION>Tmavohnedé dámske nohavice sa hodia k jednoduchému topu, košeli aj saku. Vytvoríte s nimi kombináciu na bežné nosenie alebo upravenejší pracovný outfit.Detaily produktu Materiál: 95 % polyester, 5 % elastan Údržba: pranie v práčke pri 30 °C Kód produktu: IT-SP-FL9068.96</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/tmavohnede-damske-nohavice-model-1?variant=55141243846983</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Ciemnobrazowe-eleganckie-spodnie-kuloty-RUE-PARIS-413744_6.jpg?v=1790177955</IMGURL>
-    <PRICE_VAT>24.90</PRICE_VAT>
-    <MANUFACTURER>RUE PARIS</MANUFACTURER>
-    <EAN>5906694049729</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske nohavice | Dámske klasické nohavice</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>tmavohnedá</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>S</VAL>
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
