@@ -3459,32 +3459,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55284372767047</ITEM_ID>
-    <ITEMGROUP_ID>11276858753351</ITEMGROUP_ID>
-    <PRODUCTNAME>RUE PARIS Bordová dámska vesta - XL</PRODUCTNAME>
-    <PRODUCT>RUE PARIS Bordová dámska vesta - XL</PRODUCT>
-    <DESCRIPTION>Bordová dámska vesta v sýtom vínovom odtieni dodá outfitu elegantný farebný akcent. Noste ju cez jednoduchú blúzku alebo top a doplňte nohavicami v neutrálnych farbách.Detaily produktu Materiál: 95 % polyester, 5 % elastan Údržba: pranie v práčke pri 30 °C Kód produktu: IT-KZ-FL5069.84</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/bordova-damska-vesta?variant=55284372767047</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Bordowa-elegancka-kamizelka-z-rozcieciami-RUE-PARIS-414005_4.jpg?v=1791185629</IMGURL>
-    <PRICE_VAT>33.90</PRICE_VAT>
-    <MANUFACTURER>RUE PARIS</MANUFACTURER>
-    <EAN>5906694052545</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske vrchné oblečenie | Dámske vesty</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>bordová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>XL</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55284373258567</ITEM_ID>
     <ITEMGROUP_ID>11276858949959</ITEMGROUP_ID>
     <PRODUCTNAME>RUE PARIS Tmavohnedá dámska vesta - L/XL</PRODUCTNAME>
@@ -5149,32 +5123,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55697381327175</ITEM_ID>
-    <ITEMGROUP_ID>11459107062087</ITEMGROUP_ID>
-    <PRODUCTNAME>RUE PARIS Červená elegantná blúzka s aplikáciami - UNI</PRODUCTNAME>
-    <PRODUCT>RUE PARIS Červená elegantná blúzka s aplikáciami - UNI</PRODUCT>
-    <DESCRIPTION>Červená elegantná blúzka s aplikáciami vynikne najmä v kombinácii s jednoduchými jednofarebnými kúskami. Hodí sa na stretnutia aj slávnostnejšie príležitosti.MateriálZloženie: 70 % viskóza, 30 % polyester.Kód produktu: IT-BZ-15368-1.04</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/cervena-elegantna-bluzka-s-aplikaciami?variant=55697381327175</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czerwona-dopasowana-bluzka-z-aplikacjami-RUE-PARIS-414716_5.jpg?v=1793777690</IMGURL>
-    <PRICE_VAT>22.90</PRICE_VAT>
-    <MANUFACTURER>RUE PARIS</MANUFACTURER>
-    <EAN>5906694060649</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske blúzky a košele | Dámske blúzky</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>červená</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>UNI</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55697381425479</ITEM_ID>
     <ITEMGROUP_ID>11459107193159</ITEMGROUP_ID>
     <PRODUCTNAME>RUE PARIS Bordová elegantná blúzka so vzorom - UNI</PRODUCTNAME>
@@ -6017,6 +5965,32 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>55958746792263</ITEM_ID>
+    <ITEMGROUP_ID>11575991697735</ITEMGROUP_ID>
+    <PRODUCTNAME>Factory Price Elegantný dámsky krátky kabát s okrúhlym výstrihom - 2XL/3XL</PRODUCTNAME>
+    <PRODUCT>Factory Price Elegantný dámsky krátky kabát s okrúhlym výstrihom - 2XL/3XL</PRODUCT>
+    <DESCRIPTION>Krátky kabát s okrúhlym výstrihom ponúka nadčasový vzhľad, ktorý ľahko zladíte s elegantnými aj každodennými kúskami.Detaily produktu: Okrúhly výstrih Zapínanie na patentky Farby: čierna, hnedá, ecru Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-62.00P</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/elegantny-damsky-kratky-kabat-s-okruhlym-vystrihom?variant=55958746792263</URL>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czarne-krotkie-damskie-eko-futerko-420033_1.jpg?v=1795207856</IMGURL>
+    <PRICE_VAT>64.90</PRICE_VAT>
+    <MANUFACTURER>Factory Price</MANUFACTURER>
+    <EAN>5906694133541</EAN>
+    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske vrchné oblečenie | Dámske kabáty</CATEGORYTEXT>
+    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <DELIVERY>
+      <DELIVERY_ID>DPD</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>Farba</PARAM_NAME>
+      <VAL>Čierna</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>Veľkosť</PARAM_NAME>
+      <VAL>2XL/3XL</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>55958746857799</ITEM_ID>
     <ITEMGROUP_ID>11575991697735</ITEMGROUP_ID>
     <PRODUCTNAME>Factory Price Elegantný dámsky krátky kabát s okrúhlym výstrihom - L/XL</PRODUCTNAME>
@@ -6144,58 +6118,6 @@
     <PARAM>
       <PARAM_NAME>Veľkosť</PARAM_NAME>
       <VAL>L/XL</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55958791323975</ITEM_ID>
-    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
-    <PRODUCTNAME>Factory Price Dámska krátka kožušinová bunda s opaskom - 2XL/3XL</PRODUCTNAME>
-    <PRODUCT>Factory Price Dámska krátka kožušinová bunda s opaskom - 2XL/3XL</PRODUCT>
-    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791323975</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <MANUFACTURER>Factory Price</MANUFACTURER>
-    <EAN>5906694134265</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske vrchné oblečenie | Dámske bundy</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>Tmavobéžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>2XL/3XL</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55958791356743</ITEM_ID>
-    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
-    <PRODUCTNAME>Factory Price Dámska krátka kožušinová bunda s opaskom - S/M</PRODUCTNAME>
-    <PRODUCT>Factory Price Dámska krátka kožušinová bunda s opaskom - S/M</PRODUCT>
-    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791356743</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <MANUFACTURER>Factory Price</MANUFACTURER>
-    <EAN>5906694134180</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske vrchné oblečenie | Dámske bundy</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>Čierna</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>S/M</VAL>
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
