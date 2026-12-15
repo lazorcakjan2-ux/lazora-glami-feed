@@ -2505,36 +2505,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55139843440967</ITEM_ID>
-    <ITEMGROUP_ID>11211019190599</ITEMGROUP_ID>
-    <PRODUCTNAME>Tmavobéžová dámska blúzka s riasením</PRODUCTNAME>
-    <DESCRIPTION>Tmavobéžová blúzka s riasením zaujme detailom, ktorý oživí jednoduchý outfit. Skombinujte ju s elegantnými nohavicami alebo sukňou.MateriálZloženie: 90 % viskóza, 10 % elastan.Kód produktu: RV-BZ-9202.10X</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/tmavobezova-damska-bluzka-s-riasenim</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/tmavobezova-damska-bluzka-s-riasenim?variant=55139843440967</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Blúzky a košele</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Bezowa-bluzka-basic-z-marszczeniem-BASIC-FEEL-GOOD-404033_2.jpg?v=1790173645</IMGURL>
-    <PRICE_VAT>19.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>2016103477012</GTIN>
-    <MANUFACTURER>BASIC FEEL GOOD</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>tmavobéžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>M</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55139843473735</ITEM_ID>
     <ITEMGROUP_ID>11211019190599</ITEMGROUP_ID>
     <PRODUCTNAME>Tmavobéžová dámska blúzka s riasením</PRODUCTNAME>
@@ -5845,6 +5815,36 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>55696328032583</ITEM_ID>
+    <ITEMGROUP_ID>11458970353991</ITEMGROUP_ID>
+    <PRODUCTNAME>Svetlobéžový kardigán so zapínaním na patentky</PRODUCTNAME>
+    <DESCRIPTION>Svetlobéžový kardigán so zapínaním na patentky využijete pri vrstvení každodenných aj elegantných outfitov. Skúste ho s bielym topom a hnedými nohavicami alebo s čiernou sukňou. Neutrálny odtieň uľahčuje kombinovanie s ďalšími kúskami šatníka.Detaily produktu Materiál: 45 % viskóza, 28 % polyamid, 20 % polyester, 7 % iné vlákna Údržba: pranie pri 30 °C podľa pokynov dodávateľa Kód produktu: IR-SW-W2693.29</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/svetlobezovy-damsky-kardigan-1</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/svetlobezovy-damsky-kardigan-1?variant=55696328032583</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Svetre</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowy-elegancki-kardigan-z-zapieciem-na-zatrzaski-420831_1.jpg?v=1796031600</IMGURL>
+    <PRICE_VAT>35.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694146435</GTIN>
+    <MANUFACTURER>ITALY MODA</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>farba</PARAM_NAME>
+      <VAL>svetlobéžová</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>S/M</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>55696328065351</ITEM_ID>
     <ITEMGROUP_ID>11458970353991</ITEMGROUP_ID>
     <PRODUCTNAME>Svetlobéžový kardigán so zapínaním na patentky</PRODUCTNAME>
@@ -6440,36 +6440,6 @@
     <PARAM>
       <PARAM_NAME>farba</PARAM_NAME>
       <VAL>tmavohnedá</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>ONE SIZE</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55958677619015</ITEM_ID>
-    <ITEMGROUP_ID>11575928750407</ITEMGROUP_ID>
-    <PRODUCTNAME>Dámsky kožuch z umelej kožušiny so zapínaním na patentky</PRODUCTNAME>
-    <DESCRIPTION>Elegantný kožuch s jemným kožušinovým vzhľadom a praktickým zapínaním na patentky doplní mestské aj elegantné outfity.Detaily produktu: Umelá kožušina Zapínanie na patentky Farby: hnedá, čierna, svetlosivá Univerzálna veľkosť (ONE SIZE) Materiál: 100 % polyester.Kód produktu: IT-KR-G6812.32</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/damsky-kozuch-z-umelej-kozusiny-so-zapinanim-na-patentky</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/damsky-kozuch-z-umelej-kozusiny-so-zapinanim-na-patentky?variant=55958677619015</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Kabáty</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Brazowa-zimowa-kurtka-z-miekkiego-ekofutra-421366_1.jpg?v=1795207842</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694153495</GTIN>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>farba</PARAM_NAME>
-      <VAL>Hnedá</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>veľkosť</PARAM_NAME>
