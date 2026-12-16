@@ -3969,6 +3969,36 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>55284372767047</ITEM_ID>
+    <ITEMGROUP_ID>11276858753351</ITEMGROUP_ID>
+    <PRODUCTNAME>Bordová dámska vesta</PRODUCTNAME>
+    <DESCRIPTION>Bordová dámska vesta v sýtom vínovom odtieni dodá outfitu elegantný farebný akcent. Noste ju cez jednoduchú blúzku alebo top a doplňte nohavicami v neutrálnych farbách.Detaily produktu Materiál: 95 % polyester, 5 % elastan Údržba: pranie v práčke pri 30 °C Kód produktu: IT-KZ-FL5069.84</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/bordova-damska-vesta</URL>
+    <URL_SIZE>https://lazorastudio.sk/products/bordova-damska-vesta?variant=55284372767047</URL_SIZE>
+    <CATEGORYTEXT>Dámske oblečenie | Vesty</CATEGORYTEXT>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Bordowa-elegancka-kamizelka-z-rozcieciami-RUE-PARIS-414005_4.jpg?v=1791185629</IMGURL>
+    <PRICE_VAT>33.90</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <GTIN>5906694052545</GTIN>
+    <MANUFACTURER>RUE PARIS</MANUFACTURER>
+    <DELIVERY>
+      <DELIVERY_ID>Kuriér</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>farba</PARAM_NAME>
+      <VAL>bordová</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>veľkosť</PARAM_NAME>
+      <VAL>XL</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>size_system</PARAM_NAME>
+      <VAL>INT</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>55284373258567</ITEM_ID>
     <ITEMGROUP_ID>11276858949959</ITEMGROUP_ID>
     <PRODUCTNAME>Tmavohnedá dámska vesta</PRODUCTNAME>
@@ -6126,32 +6156,6 @@
     <PARAM>
       <PARAM_NAME>veľkosť</PARAM_NAME>
       <VAL>L/XL</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>size_system</PARAM_NAME>
-      <VAL>INT</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55697385128263</ITEM_ID>
-    <ITEMGROUP_ID>11459110568263</ITEMGROUP_ID>
-    <PRODUCTNAME>Čierna flanelová kockovaná košeľa</PRODUCTNAME>
-    <DESCRIPTION>Čierna flanelová kockovaná košeľa je vhodná na ležérne vrstvenie. Noste ju samostatne alebo rozopnutú cez jednoduché tričko.MateriálZloženie: 70 % bavlna, 30 % polyester.Kód produktu: IR-KS-FF079.30</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/cierna-flanelova-kockovana-kosela</URL>
-    <URL_SIZE>https://lazorastudio.sk/products/cierna-flanelova-kockovana-kosela?variant=55697385128263</URL_SIZE>
-    <CATEGORYTEXT>Dámske oblečenie | Blúzky a košele</CATEGORYTEXT>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Czarna-flanelowa-koszula-w-krate-420783_1.jpg?v=1793777733</IMGURL>
-    <PRICE_VAT>28.90</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <GTIN>5906694145322</GTIN>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <DELIVERY>
-      <DELIVERY_ID>Kuriér</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>veľkosť</PARAM_NAME>
-      <VAL>UNI</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>size_system</PARAM_NAME>
