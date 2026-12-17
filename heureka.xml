@@ -1301,6 +1301,32 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>55958677619015</ITEM_ID>
+    <ITEMGROUP_ID>11575928750407</ITEMGROUP_ID>
+    <PRODUCTNAME>ITALY MODA Dámsky kožuch z umelej kožušiny so zapínaním na patentky - ONE SIZE</PRODUCTNAME>
+    <PRODUCT>ITALY MODA Dámsky kožuch z umelej kožušiny so zapínaním na patentky - ONE SIZE</PRODUCT>
+    <DESCRIPTION>Elegantný kožuch s jemným kožušinovým vzhľadom a praktickým zapínaním na patentky doplní mestské aj elegantné outfity.Detaily produktu: Umelá kožušina Zapínanie na patentky Farby: hnedá, čierna, svetlosivá Univerzálna veľkosť (ONE SIZE) Materiál: 100 % polyester.Kód produktu: IT-KR-G6812.32</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/damsky-kozuch-z-umelej-kozusiny-so-zapinanim-na-patentky?variant=55958677619015</URL>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Brazowa-zimowa-kurtka-z-miekkiego-ekofutra-421366_1.jpg?v=1795207842</IMGURL>
+    <PRICE_VAT>64.90</PRICE_VAT>
+    <MANUFACTURER>ITALY MODA</MANUFACTURER>
+    <EAN>5906694153495</EAN>
+    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske vrchné oblečenie | Dámske kabáty</CATEGORYTEXT>
+    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <DELIVERY>
+      <DELIVERY_ID>DPD</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>Farba</PARAM_NAME>
+      <VAL>Hnedá</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>Veľkosť</PARAM_NAME>
+      <VAL>ONE SIZE</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>55958677651783</ITEM_ID>
     <ITEMGROUP_ID>11575928750407</ITEMGROUP_ID>
     <PRODUCTNAME>ITALY MODA Dámsky kožuch z umelej kožušiny so zapínaním na patentky - ONE SIZE</PRODUCTNAME>
@@ -1792,6 +1818,32 @@
     <PARAM>
       <PARAM_NAME>Veľkosť</PARAM_NAME>
       <VAL>2XL/3XL</VAL>
+    </PARAM>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>55958791258439</ITEM_ID>
+    <ITEMGROUP_ID>11576032985415</ITEMGROUP_ID>
+    <PRODUCTNAME>Factory Price Dámska krátka kožušinová bunda s opaskom - S/M</PRODUCTNAME>
+    <PRODUCT>Factory Price Dámska krátka kožušinová bunda s opaskom - S/M</PRODUCT>
+    <DESCRIPTION>Krátka kožušinová bunda s opaskom a golierom zvýrazní pás a dodá zimným kombináciám elegantný vzhľad.Detaily produktu: Krátky strih s golierom Opasok Farby: svetlobéžová, tmavobéžová, čierna Veľkosti: S/M, L/XL, 2XL/3XL Materiál: 38,4 % vlna, 23,5 % polyester, 15,3 % angora, 22,8 % viskóza.Údržba: chemické čistenie.Kód produktu: MBM-KR-25-66.98P</DESCRIPTION>
+    <URL>https://lazorastudio.sk/products/damska-kratka-kozusinova-bunda-s-opaskom?variant=55958791258439</URL>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowe-damskie-futro-z-kolnierzem-420036_1.jpg?v=1795210362</IMGURL>
+    <PRICE_VAT>64.90</PRICE_VAT>
+    <MANUFACTURER>Factory Price</MANUFACTURER>
+    <EAN>5906694134241</EAN>
+    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske vrchné oblečenie | Dámske bundy</CATEGORYTEXT>
+    <DELIVERY_DATE>3</DELIVERY_DATE>
+    <DELIVERY>
+      <DELIVERY_ID>DPD</DELIVERY_ID>
+      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
+    </DELIVERY>
+    <PARAM>
+      <PARAM_NAME>Farba</PARAM_NAME>
+      <VAL>Tmavobéžová</VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME>Veľkosť</PARAM_NAME>
+      <VAL>S/M</VAL>
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
