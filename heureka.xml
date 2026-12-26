@@ -949,32 +949,6 @@
     </PARAM>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>55696326951239</ITEM_ID>
-    <ITEMGROUP_ID>11458969698631</ITEMGROUP_ID>
-    <PRODUCTNAME>ITALY MODA Svetlobéžový rozopínací sveter s volánikmi - ONE SIZE</PRODUCTNAME>
-    <PRODUCT>ITALY MODA Svetlobéžový rozopínací sveter s volánikmi - ONE SIZE</PRODUCT>
-    <DESCRIPTION>Svetlobéžový rozopínací sveter s volánikmi prináša do outfitu jemný romantický detail. Noste ho s jednoduchým topom a nohavicami s vysokým pásom alebo ho skombinujte s jednofarebnou sukňou. Svetlý odtieň pekne doplní krémové, hnedé aj čierne kúsky.Detaily produktu Materiál: 51 % viskóza, 28 % polyester, 21 % polyamid Údržba: pranie pri 30 °C podľa pokynov dodávateľa Kód produktu: IR-SW-QF9581.13</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/svetlobezovy-damsky-kardigan?variant=55696326951239</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Jasnobezowy-rozpinany-sweter-z-falbankami-420316_1.jpg?v=1796031568</IMGURL>
-    <PRICE_VAT>28.90</PRICE_VAT>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <EAN>5906694138010</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámské mikiny a svetry | Dámske svetre a pulóvre</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>svetlobéžová</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>ONE SIZE</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>55696327016775</ITEM_ID>
     <ITEMGROUP_ID>11458969764167</ITEMGROUP_ID>
     <PRODUCTNAME>ITALY MODA Sivý dámsky sveter polo s ozdobnými gombíkmi - ONE SIZE</PRODUCTNAME>
@@ -1294,32 +1268,6 @@
     <PARAM>
       <PARAM_NAME>Farba</PARAM_NAME>
       <VAL>tmavohnedá</VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME>Veľkosť</PARAM_NAME>
-      <VAL>ONE SIZE</VAL>
-    </PARAM>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>55958677619015</ITEM_ID>
-    <ITEMGROUP_ID>11575928750407</ITEMGROUP_ID>
-    <PRODUCTNAME>ITALY MODA Dámsky kožuch z umelej kožušiny so zapínaním na patentky - ONE SIZE</PRODUCTNAME>
-    <PRODUCT>ITALY MODA Dámsky kožuch z umelej kožušiny so zapínaním na patentky - ONE SIZE</PRODUCT>
-    <DESCRIPTION>Elegantný kožuch s jemným kožušinovým vzhľadom a praktickým zapínaním na patentky doplní mestské aj elegantné outfity.Detaily produktu: Umelá kožušina Zapínanie na patentky Farby: hnedá, čierna, svetlosivá Univerzálna veľkosť (ONE SIZE) Materiál: 100 % polyester.Kód produktu: IT-KR-G6812.32</DESCRIPTION>
-    <URL>https://lazorastudio.sk/products/damsky-kozuch-z-umelej-kozusiny-so-zapinanim-na-patentky?variant=55958677619015</URL>
-    <IMGURL>https://cdn.shopify.com/s/files/1/1009/2927/4183/files/pol_pl_Brazowa-zimowa-kurtka-z-miekkiego-ekofutra-421366_1.jpg?v=1795207842</IMGURL>
-    <PRICE_VAT>64.90</PRICE_VAT>
-    <MANUFACTURER>ITALY MODA</MANUFACTURER>
-    <EAN>5906694153495</EAN>
-    <CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Dámske oblečenie | Dámske vrchné oblečenie | Dámske kabáty</CATEGORYTEXT>
-    <DELIVERY_DATE>3</DELIVERY_DATE>
-    <DELIVERY>
-      <DELIVERY_ID>DPD</DELIVERY_ID>
-      <DELIVERY_PRICE>4.99</DELIVERY_PRICE>
-    </DELIVERY>
-    <PARAM>
-      <PARAM_NAME>Farba</PARAM_NAME>
-      <VAL>Hnedá</VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME>Veľkosť</PARAM_NAME>
